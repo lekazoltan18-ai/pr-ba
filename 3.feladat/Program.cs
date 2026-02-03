@@ -1,0 +1,21 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace _3.feladat
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Mennyiség:");
+            int mennyiseg = int.Parse(Console.ReadLine());
+            Console.WriteLine($"Hektoliterben:{(double)mennyiseg/1000} hl");
+            Console.WriteLine($"literben:{(double)mennyiseg/10} l");
+            Console.WriteLine($"mililiterben:{(double)mennyiseg*100} ml");
+            Console.ReadKey();
+        }
+    }
+}

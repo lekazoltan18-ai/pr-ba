@@ -1,0 +1,6 @@
+C:\Users\tanulo\source\repos\Adatkiésbevitel\4.feladat\bin\Debug\4.feladat.exe.config
+C:\Users\tanulo\source\repos\Adatkiésbevitel\4.feladat\bin\Debug\4.feladat.exe
+C:\Users\tanulo\source\repos\Adatkiésbevitel\4.feladat\bin\Debug\4.feladat.pdb
+C:\Users\tanulo\source\repos\Adatkiésbevitel\4.feladat\obj\Debug\4.feladat.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\Adatkiésbevitel\4.feladat\obj\Debug\4.feladat.exe
+C:\Users\tanulo\source\repos\Adatkiésbevitel\4.feladat\obj\Debug\4.feladat.pdb
